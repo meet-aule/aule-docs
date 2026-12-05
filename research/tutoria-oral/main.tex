@@ -1,0 +1,263 @@
+% !TeX program = pdflatex
+\documentclass[pdflatex,sn-apa]{sn-jnl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-nodecimaldot,es-noshorthands,es-tabla]{babel}
+\usepackage{amsmath,booktabs,tabularx,array}
+\hypersetup{pdftitle={¿Cuándo puede un escolar resolver un ejercicio sin ayuda?},pdflang={es-PE},pdfsubject={Protocolo piloto de tutoría oral en matemáticas}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\pdial}{p_{\mathrm{D}}}
+\newcommand{\pbase}{p_{0}}
+
+\begin{document}
+% La plantilla APA entrega las URL de repositorios y actas como un argumento de este entorno.
+\renewenvironment{APACrefURL}[1]{\url{#1}}{}
+\renewcommand{\keywordname}{Palabras clave}
+\title[El diálogo como predictor del desempeño matemático]{¿Cuándo puede un escolar resolver un ejercicio sin ayuda? Valor predictivo del diálogo en un tutor oral de matemáticas en español}
+\subtitle{Protocolo piloto prospectivo}
+\abstract{¿Cuánto añade la conversación entre un escolar y un tutor oral a lo que ya se sabe sobre la tarea siguiente? Se propone un piloto con 30 escolares de primero y segundo de primaria y hasta tres sesiones por participante. Al cierre de una práctica en español, dos llamadas independientes al mismo modelo estimarán la probabilidad de acertar en un ejercicio nuevo de conteo o comparación. Una recibirá la ficha de la tarea y la otra recibirá además los turnos del tutor y del escolar. La segunda podrá abstenerse si la práctica carece de evidencia interpretable. Se contrastarán ambas probabilidades con la misma primera selección en pantalla, siempre que haya ocurrido antes de pedir o recibir ayuda matemática. Se compararán los errores de Brier dando idéntico peso a cada escolar que aporte al menos un par. Se informará qué proporción de las sesiones iniciadas admite la comparación y qué escolares quedan representados. Una simulación y un ensayo local de envío con datos ficticios ilustran la precisión esperable y el control de información futura. La recogida de datos con escolares está pendiente.}
+\keywords{tutoría oral, educación matemática primaria, evaluación formativa, predicción del desempeño, calibración}
+\maketitle
+\raggedbottom
+
+\section{La pregunta que deja una respuesta correcta}
+Un escolar compara 12 y 15 y contesta «15». ¿Llegó al resultado comparando los números o repitió lo que acababa de oír? Para decidir cómo continuar la práctica, importa la diferencia. Un ejercicio con dos números nuevos ofrece al tutor la oportunidad de ver qué puede hacer el escolar por su cuenta. También permite comprobar cuánto ayudaba la conversación a anticipar ese primer intento.
+
+En un sistema que enseña y evalúa a la vez, las pistas tienen dos funciones. Pueden facilitar que el escolar continúe y, al mismo tiempo, cambian lo que se puede inferir de su respuesta. Los experimentos sobre el momento y la cantidad de apoyo en tutores cognitivos exponen esta tensión \citep{koedinger}. Una medida de desempeño que conserva solo el acierto final pierde parte de la historia del ejercicio. El problema inverso aparece si se anota como error una petición de ayuda antes de que el escolar haya elegido.
+
+El objetivo principal es estimar cuánto cambia el error de predicción al incorporar la conversación completa a una ficha de la tarea. En cada ejercicio nuevo se contrastarán ambas probabilidades con la corrección de la primera selección anterior a la petición o a la presentación de ayuda matemática. Se espera un error menor al incorporar la conversación. El contraste incluye tanto la respuesta del escolar como la ayuda que el tutor decidió ofrecerle. Su contribución conjunta es la cantidad que el diseño permite estimar. El segundo objetivo es establecer para cuántos escolares y oportunidades puede efectuarse esa comparación.
+
+\section{Qué aportan los estudios anteriores}
+En ASSISTments, \citet{feng} usaron información sobre la ayuda que necesitó el estudiante al resolver problemas para predecir el rendimiento en una prueba estatal de matemáticas. En MATHia, \citet{zheng} estudiaron cuánto aportaban las medidas del tutor y el desempeño previo a la predicción de resultados estatales. Ambos trabajos motivan la comparación con una referencia que disponga de menos información. El desfase entre una sesión y una prueba estatal es distinto del que separa dos ejercicios consecutivos. Tampoco cabe dar por supuesto que la conversación sea necesaria cuando el grado y la dificultad de la tarea ya explican parte de los aciertos.
+
+Por la edad y el medio oral, el precedente más próximo es el de \citet{crossley}. Se estudiaron 36 escolares que trabajaron en parejas con un tutor digital de fracciones. En Aule, la intervención inmediatamente anterior procede del tutor y puede contener una pista. La tabla~\ref{tab:precedentes} distingue el horizonte y el criterio externo de los trabajos más cercanos.
+
+En lectura en voz alta, \citet{vidal} observaron que incorporar repeticiones e inicios truncados al reconocimiento de voz mejoró la transcripción en escolares hispanohablantes de 8 a 13 años. El texto que se leía era conocido. Un escolar que conversa sobre números dispone de más maneras de expresar una respuesta. Por eso la corrección del ejercicio de Aule se establecerá mediante la selección en pantalla. Se registrará por separado cuántas veces la práctica oral careció de una respuesta interpretable.
+
+El seguimiento del conocimiento en conversaciones matemáticas se ha estudiado con modelos de lenguaje \citep{scarlatos}. Incorporar la dificultad de la tarea siguiente modifica la información disponible al emitir el pronóstico \citep{huang}. Parte de esta línea de trabajo usa MathDial, que contiene intervenciones de estudiantes simulados. Reservar el ejercicio antes de escuchar al escolar y ofrecer a ambos evaluadores la misma ficha permite examinar por separado el aporte del diálogo. Una clave externa fija el acierto y evita que el modelo juzgue su propia predicción.
+
+En ALTER-Math, \citet{zhang} combinaron trazas de ejercicios y conversaciones opcionales posteriores en una plataforma de matemáticas de secundaria. En tutoría entre pares, \citet{borchers} distinguieron intervenciones que orientaban al compañero de aquellas en que se le daba la respuesta. En Aule, una explicación tras el error puede enriquecer la práctica que precede al ejercicio siguiente. Usar esa explicación para predecir el error que la motivó introduciría información del propio desenlace.
+
+Otros trabajos aclaran qué desenlace conviene nombrar. \citet{rus} estudiaron la estimación de conocimientos previos a partir del diálogo. \citet{nye} distinguieron desempeño dentro del tutor y transferencia en matemáticas. \citet{bastani} separaron la práctica asistida por IA en secundaria de una evaluación posterior sin asistencia. Aquí se observará una respuesta inmediata. Establecer cuánto dura un aprendizaje o atribuirlo a Aule exigiría observaciones y un diseño adicionales.
+
+\begin{table}[htbp]
+\caption{Población, interacción y criterio observado en tres precedentes y en el piloto.}\label{tab:precedentes}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}LL@{}}
+\toprule
+Estudio & Población, idioma e interacción & Momento y criterio externo\\
+\midrule
+\citet{crossley} & Cuarto y quinto de primaria. Conversación oral en inglés entre pares. & Lenguaje durante la colaboración y pruebas individuales de matemáticas antes y después de la intervención.\\
+\citet{vidal} & Escolares de 8 a 13 años. Lectura en voz alta en español. & Palabras reconocidas durante la lectura, cotejadas con una transcripción de referencia.\\
+\citet{zhang} & Secundaria. Práctica y chat opcional con el tutor. Idioma del corpus sin precisar. & Interacciones disponibles antes del paso siguiente y corrección registrada en ese paso.\\
+Aule (propuesto) & Primero y segundo de primaria. Conversación oral en español con el tutor. & Pronóstico al cerrar la práctica y primera selección independiente en un ejercicio nuevo, cotejada con su clave.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Cómo informa la literatura peruana el banco de ejercicios}
+En primer grado de una institución privada de Lima, \citet{cotrina} estudió las estrategias docentes para trabajar el pensamiento numérico mediante entrevistas y observación. En quinto grado, \citet{boyco} examinó la retroalimentación en matemáticas mediante encuestas a alumnas y observaciones de aula. En el primer estudio las docentes describieron cómo ordenar y clasificar objetos ayuda a construir la noción de número. En el segundo se observó que una devolución oral podía llegar mientras las alumnas trabajaban y que también se daban indicaciones entre compañeras. Estos antecedentes orientan la revisión de las representaciones que se mostrarán a los escolares y la definición de qué intervención del tutor ya constituye una pista. \citet{olguin} revisaron los predictores cognitivos del desempeño matemático, entre ellos el sentido numérico simbólico. Su trabajo ayuda a delimitar la inferencia que admite un solo ejercicio. Acertar en una comparación aporta una observación sobre esa tarea y deja abierta la cuestión del dominio de la habilidad.
+
+La selección bibliográfica fue narrativa. Una consulta documentada en ERIC recuperó 283 registros distintos, y se revisaron sus títulos. Tras una primera lectura dirigida de tres trabajos se examinaron otros cuatro textos completos por su tratamiento de las pistas, la conversación o el momento de la predicción. Se incorporaron tres de esos cuatro al manuscrito. La búsqueda por citas, actas y repositorios complementó esa selección. Se añadió una consulta dirigida sobre reconocimiento de voz infantil en español para fundamentar la elección del mecanismo de respuesta. Para las tres tesis peruanas se contrastaron la portada, el método y los resultados o conclusiones con las fichas institucionales. Las cadenas para Scopus y Web of Science están disponibles en el registro de búsqueda y su ejecución institucional queda pendiente.
+
+\section{Método propuesto}
+\subsection{Participantes, sesiones y tareas}
+Se invitará a familias que usan Aule en español con escolares de primero o segundo de primaria. El reclutamiento durará ocho semanas o hasta inscribir a 30 escolares. Cada escolar podrá aportar hasta tres sesiones distintas dentro de sus cuatro semanas de seguimiento. La unidad de observación será una oportunidad reservada al inicio de una sesión de estudio. Si la familia sale durante la práctica, la oportunidad seguirá en el denominador. Se documentarán el grado, el número de estudiantes inscritos y cuántos llegan a cada una de las tres sesiones. El máximo de 90 oportunidades corresponde al diseño. Se comprobará el acceso a familias de esos grados antes de invitarlas. Cambiar de grado exigiría revisar el banco y fechar otra versión. Con 30 escolares que completaran dos sesiones cada uno, el umbral propuesto del 70\,\% equivaldría a 42 pares entre 60 reservas. Esos 42 pares pueden proceder de 21 escolares o de los 30, incluso con el mismo número de pares en cada sesión (figura~\ref{fig:cobertura}). Por ello se informará también cuántos escolares aportaron al menos un par, con su denominador de escolares que iniciaron una sesión.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{material/cobertura.pdf}
+\caption{Dos distribuciones ficticias con 42 pares evaluables entre 60 reservas. Cada columna representa a un escolar. El círculo lleno indica dos pronósticos a tiempo y una primera selección puntuable. En A quedan fuera nueve escolares. En B todos aportan al menos un par.}\label{fig:cobertura}
+\end{figure}
+
+La meta de 30 escolares se adoptó para explorar la factibilidad y la precisión de la cobertura. Se simularon 10\,000 cohortes por escenario, con probabilidad marginal de par evaluable de 0,70, retornos fijos y semilla 451. En un escenario los resultados de las visitas fueron independientes. En el otro, cada escolar tuvo una probabilidad propia extraída de una distribución beta que induce correlación intraescolar de 0,40. La tabla~\ref{tab:precision} muestra cuánto podría variar la proporción observada entre cohortes. Las familias podrían volver en función de su experiencia, una selección que esta simulación deja abierta. Se informará cualquier déficit de reclutamiento al cabo de las ocho semanas.
+
+\begin{table}[htbp]
+\caption{Cobertura simulada. Percentiles 2,5 y 97,5 de la proporción de reservas evaluables entre cohortes de 30 escolares.}\label{tab:precision}
+\small
+\begin{tabularx}{\linewidth}{@{}Lccc@{}}
+\toprule
+Visitas por escolar & Reservas & $\rho=0$ & $\rho=0{,}40$\\
+\midrule
+Una por escolar & 30 & 53,3--86,7\,\% & 53,3--86,7\,\%\\
+Diez con una, diez con dos y diez con tres & 60 & 58,3--81,7\,\% & 55,0--83,3\,\%\\
+Tres por escolar & 90 & 60,0--78,9\,\% & 56,7--82,2\,\%\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+El banco suplementario contiene seis formas hasta 20, con la consigna, la disposición en pantalla, la clave y los distractores. La dificultad inicial de comparación será baja dentro de la misma decena con distancia de al menos tres unidades. En conteo, será baja con hasta ocho puntos en una o dos filas regulares. Las demás formas tendrán dificultad inicial alta dentro del banco. Dos docentes evaluarán independientemente cada forma para cada grado. Ante discrepancias registrarán el rasgo observable, revisarán la regla y volverán a clasificar las formas afectadas. Una forma sin acuerdo se reemplazará y revisará antes de fechar el banco. Con dos opciones en comparación y tres en conteo, una selección al azar tiene distinta probabilidad de acierto. La ficha común recogerá el número de opciones.
+
+Dentro de cada grado, el orden de inscripción asignará las seis secuencias de la tabla~\ref{tab:orden} en bloques sucesivos. En cada bloque completo, cada forma ocupa una vez cada visita. En los bloques impares, contando desde cero, se invertirá el lado de los números en comparación. En conteo se rotarán las opciones hacia la izquierda tantas posiciones como el resto de dividir el número de bloque entre tres. La forma se reservará al iniciar la visita, antes de la práctica, y permanecerá oculta. Una ausencia se registrará aparte y la siguiente sesión iniciada usará la próxima columna pendiente. Una sesión iniciada y abandonada consumirá su reserva. Se informarán las reservas y los pares realizados por forma y visita. Una exposición previa a la misma forma invalidará ese intento.
+
+\begin{table}[htbp]
+\caption{Forma reservada en cada visita según el orden de inscripción dentro del bloque de cada grado. C indica comparación y N indica conteo.}\label{tab:orden}
+\centering\small
+\begin{tabular*}{.92\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+Inscripción & Visita 1 & Visita 2 & Visita 3\\
+\midrule
+1 & C1 & N2 & C3\\
+2 & N1 & C2 & N3\\
+3 & C2 & N3 & C1\\
+4 & N2 & C3 & N1\\
+5 & C3 & N1 & C2\\
+6 & N3 & C1 & N2\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Dos pronósticos antes de abrir el ejercicio}
+Al terminar la práctica se cerrará la ventana de diálogo. El evaluador con diálogo emitirá $\pdial$ y el de referencia emitirá $\pbase$, ambos entre cero y uno. La pregunta común será la probabilidad de que la primera selección sea correcta entre quienes elijan antes de pedir una pista o de que el tutor les presente ayuda matemática. La ficha compartida contendrá grado, habilidad, dificultad prevista, formato y número de opciones. Solo el primero recibirá los turnos de práctica anteriores al corte. Cada llamada tendrá un contexto independiente, sin memoria de sesiones anteriores. Las opciones concretas, la clave, la selección posterior y el resumen familiar quedarán fuera de ambos contextos.
+
+Durante la práctica se conservarán la consigna verbal y los turnos finales recibidos antes del corte. Si el tutor dijo «doce a la izquierda y quince a la derecha», la respuesta «el de la derecha» identifica el 15. Si solo preguntó «¿cuál es mayor?» y el escolar respondió lo mismo, el referente visual queda sin resolver. En ausencia de otra respuesta matemática interpretable, la rama con diálogo registrará una abstención. Un número, una elección vinculable con la consigna o un procedimiento reconocible son admisibles incluso cuando son incorrectos. La ficha de referencia se enviará también en caso de abstención. La imagen de la práctica y la disposición del ejercicio reservado quedan fuera de ambas peticiones.
+
+Al cierre se dispararán en paralelo las llamadas elegibles. Compartirán instrucción, versión del modelo, parámetros y plazo. Solo contará la primera respuesta de cada rama, sin reintentos. Deberá llegar antes de que se autorice abrir el ejercicio y dentro de cinco segundos desde el cierre. La apertura seguirá el ritmo habitual del tutor. Un reloj monotónico del servicio registrará cierre, envío, recepción y autorización de apertura. Se guardarán la longitud en caracteres de cada entrada, la latencia y, cuando se disponga de ellos, los tokens. Una respuesta tardía o ilegible y un valor fuera de rango se consignarán como incidencias técnicas. Si el cliente abre el ejercicio por su cuenta y falta prueba de precedencia, la validez temporal quedará indeterminada. El tutor que acompaña al escolar y la interfaz de práctica desconocerán las probabilidades. Se archivarán las versiones del reconocedor, la instrucción y la configuración de inferencia, así como las fechas y reservas afectadas por cualquier cambio.
+
+En un ensayo local se enviaron por HTTP las seis peticiones de tres sesiones ficticias a un receptor sin inferencia. Dos historias idénticas hasta el corte tuvieron desenlaces distintos y una transcripción tardía. Sus cargas coincidieron por rama. Al cambiar una respuesta anterior al corte en la tercera historia, cambió solo la entrada con diálogo. El cotejo de los cuerpos recibidos detectó dos alteraciones deliberadas, una clave de respuesta y un turno tardío. El suplemento conserva los seis cuerpos y sus huellas. Antes de invitar a las familias se repetirá el ensayo con la versión y el adaptador que se usarán en campo, en el último punto de envío. Se archivarán las seis cargas sintéticas realmente emitidas, destino, versiones, parámetros compartidos y resultados de los controles. Una discrepancia exigirá corregir el envío y repetir la prueba. La verificación del sistema de campo sigue pendiente.
+
+La figura~\ref{fig:secuencia} resume qué información estará disponible al emitir los dos pronósticos.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{secuencia.pdf}
+\caption{Secuencia de un intento con ambas llamadas a tiempo. Los círculos huecos indican envío y los llenos, recepción. La apertura limita la validez en este ejemplo. Si la transición tarda más, rige el plazo de cinco segundos a partir del cierre.}\label{fig:secuencia}
+\end{figure}
+
+\subsection{La primera selección y la primera ayuda}
+Al abrirse el ejercicio, el escolar podrá elegir, pedir ayuda o pasar. La clave del banco puntuará su primera selección. La petición explícita de ayuda cerrará la observación aunque el tutor tarde en responder. Una orientación iniciada por el tutor contará desde la primera presentación visual o el inicio de reproducción del audio. Una repetición literal y neutral mantendrá abierta la observación. «No se escucha» registrará una dificultad declarada para oír. Si al repetir la consigna se destaca una opción o se explica cómo resolverla, esa intervención contará como ayuda. En ASSISTments y Junyi, \citet{chaudhry} modelaron por separado el uso de pistas y el rendimiento. La tabla~\ref{tab:eventos} aplica estas distinciones al primer intento.
+
+El cliente asignará un ordinal creciente dentro de cada reserva e instancia al toque, a la presentación visible de la pista y al aviso del reproductor de que comenzó el audio. Este último indica reproducción y solo aproxima lo que oyó el escolar. El envío de una pista por el servidor no acredita su presentación. La petición pulsada se fechará en el cliente. Una petición hablada se vinculará con el intervalo capturado de la intervención, incluso si la transcripción llega tarde. Si el intervalo se superpone al toque y las trazas no permiten ordenar ambos hechos, el desenlace quedará indeterminado. El guion suplementario especifica diez casos de aceptación, con demoras, reenvíos y reinicios del cliente. Se ejecutarán en el sistema de campo con datos sintéticos antes del reclutamiento. Un cambio de instancia necesitará continuidad verificable del registro para ordenar sucesos entre ambas.
+
+\begin{table}[htbp]
+\caption{Decisiones sobre el primer intento del ejercicio reservado.}\label{tab:eventos}
+\begin{tabularx}{\linewidth}{@{}LL@{}}
+\toprule
+Secuencia observada & Registro para el estudio\\
+\midrule
+Elige una opción y más tarde recibe una pista. & Se compara su primera opción con la clave, aunque después la cambie.\\
+Pide repetir la consigna, la oye de nuevo y elige. & Se registra la repetición neutral y se puntúa la primera selección.\\
+Pide una pista antes de elegir. & Se registra la petición. El desenlace independiente queda sin observar.\\
+El tutor revela la respuesta antes de la primera selección. & Se invalida el intento y se registra la revelación.\\
+La pista y la selección llegan con el mismo tiempo. & Se usa el orden verificable de los eventos. Sin ese orden, el intento queda indeterminado.\\
+Se reenvía el mismo evento tras una reconexión. & Se conserva una copia si es idéntica. Una contradicción que afecte el desenlace y persista tras revisar el registro deja el intento indeterminado.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La clave de cada evento del cliente será la terna reserva, instancia y ordinal. En los eventos del servicio se usará su identificador estable de origen dentro de la reserva. Ante dos contenidos para la misma clave se consultarán el registro original y los acuses de presentación o reproducción. Si persiste una contradicción relevante, la reserva se conservará en cobertura y se excluirá del análisis que dependa del hecho indeterminado.
+
+\subsection{Revisión de las reglas antes del piloto}
+La ficha docente suplementaria presenta ocho secuencias ficticias. Antes de abrir la clave, dos revisores codificarán por separado la disponibilidad del pronóstico con diálogo, la corrección de la primera selección independiente y la inclusión del par. Se registrarán los acuerdos sobre ocho para cada decisión antes de discutirla. Si discrepan, identificarán qué hecho faltaba para decidir y dejarán constancia de la regla revisada. Interesa en particular distinguir las pausas por problemas de audio de las que expresan una duda matemática.
+
+En un tutor de geometría, \citet{roll} documentaron ayudas que iban desde orientar la atención hasta revelar el valor que debía ingresarse. En un tutor oral también importa cuándo esa orientación llega al escolar. Para el análisis principal se conservará el corte en la petición. Como comprobación descriptiva se contará además quién eligió antes de que empezara a mostrarse o a sonar la primera ayuda matemática, aunque ya la hubiera pedido. Se exigirá constancia del orden en ambos recuentos. La tabla~\ref{tab:peticion} muestra qué cambia al aplicar las dos definiciones a la misma ficha. En el piloto se informará cuántas selecciones cambian de categoría y cuántas son correctas. Los pronósticos se solicitan para la definición principal.
+
+Durante el piloto, dos revisores codificarán por separado todas las reservas, hasta 90. Recibirán los turnos mínimos y eventos seudonimizados, con las probabilidades, las salidas de cada modelo y la etiqueta del otro revisor ocultas. Clasificarán la presencia de evidencia matemática, la primera selección independiente y el motivo de exclusión. La validez técnica de cada llamada se resolverá mediante el registro de tiempos y formato. Se informarán acuerdos y denominadores iniciales por decisión. Una tercera persona independiente examinará las discrepancias con la misma información. Si el registro resulta insuficiente se conservará la categoría indeterminada. Se custodiarán las dos etiquetas iniciales, la resolución y su motivo.
+
+\begin{table}[htbp]
+\caption{Dos criterios para cerrar la observación en los ocho casos ficticios de la ficha docente.}\label{tab:peticion}
+\begin{tabularx}{\linewidth}{@{}Lcc@{}}
+\toprule
+& \shortstack{Al pedir o\\recibir ayuda} & \shortstack{Al empezar a\\recibir ayuda}\\
+\midrule
+Selecciones puntuables / reservas & 4/8 & 5/8\\
+Aciertos / selecciones puntuables & 2/4 & 3/5\\
+Pares evaluables / reservas & 2/8 & 3/8\\
+\bottomrule
+\end{tabularx}
+\par\smallskip\noindent\footnotesize Solo cambia el caso B. El escolar pide una pista y elige la opción correcta antes de oírla. En el caso E el orden sigue indeterminado. Un par exige dos pronósticos a tiempo y una selección puntuable.
+\end{table}
+
+\subsection{Uso de herramientas de IA en la preparación}
+Se utilizó Codex de OpenAI para buscar bibliografía, proponer decisiones metodológicas, redactar y revisar el manuscrito, preparar el código \LaTeX{} y comprobar los cálculos del ejemplo. La revisión sustantiva y la aprobación final por quienes firmen el estudio están pendientes.
+
+\section{Plan de análisis}
+La tabla~\ref{tab:salidas} resume los análisis previstos y sus denominadores. Sea $y_{ij}$ la corrección de la primera selección independiente del escolar $i$ en la oportunidad $j$, con valores de uno para un acierto y cero para un error. Un par evaluable requiere $y_{ij}$ observado y ambas probabilidades válidas antes de mostrar el ejercicio. Para un pronóstico $p$, el error de Brier binario es $(p-y)^2$ \citep{ferro}. Si $J_i$ es el conjunto de pares evaluables del escolar $i$, $n_i=|J_i|$ y $m$ el número de escolares con $n_i>0$, la diferencia principal será
+\begin{equation}
+\widehat{\Delta} =
+\frac{1}{m}\sum_{i:\,n_i>0}\frac{1}{n_i}\sum_{j\in J_i}
+\left[(p_{\mathrm{D},ij}-y_{ij})^2-(p_{0,ij}-y_{ij})^2\right].
+\label{eq:brier}
+\end{equation}
+El estimando es la diferencia media de Brier en las oportunidades con primera selección independiente observable y ambos pronósticos válidos, dando el mismo peso a cada escolar que aportó al menos un par. Un valor negativo favorece al pronóstico con diálogo. Se comunicarán los dos errores, su diferencia y los números de escolares y pares. Sin pares, la diferencia quedará sin estimar. Se repetirá el cálculo con igual peso para cada oportunidad. Quienes piden pronto una pista y quienes carecen de una práctica interpretable pueden quedar sistemáticamente fuera. Se mostrará cuántos escolares aportaron cero, uno, dos o tres pares y se contrastarán descriptivamente las pérdidas por grado, habilidad y motivo.
+
+\subsection{Referencias, abstenciones e incertidumbre}
+Como referencia retrospectiva se usarán todas las respuestas independientes de otros escolares del mismo estrato de habilidad, formato y dificultad, incluidas las recogidas después de la sesión evaluada y las que coincidan con abstención. Con $a$ aciertos en $n$ intentos ajenos, se estimará $(a+1)/(n+2)$. Un estrato vacío dará $0{,}5$ y se comunicará su frecuencia. Se calculará el Brier en los mismos pares de la ecuación~\ref{eq:brier}. Esta referencia resume la cohorte una vez cerrada. Evaluar una versión utilizable durante la tutoría exigiría otra comparación con datos estrictamente anteriores a cada pronóstico.
+
+La cobertura será el número de pares evaluables dividido por todas las oportunidades reservadas. Se mostrarán los recuentos desde la reserva hasta la selección y los motivos de pérdida, incluidos salida, petición de ayuda, ítem comprometido, predicción tardía y fallo técnico. La disponibilidad del pronóstico y la observación del desenlace se tabularán en columnas separadas. Una sesión puede tener ambas incidencias y contará una sola vez en el denominador. Se repetirá la estimación de cobertura usando solo la primera sesión de cada escolar. Entre oportunidades con una selección independiente y una ficha válida se mostrarán por separado la proporción de aciertos cuando hubo pronóstico con diálogo y cuando hubo abstención prevista. Este contraste descriptivo mostrará si ambos grupos ya diferían en el desenlace observable.
+
+La política de respaldo usará $\pdial$ cuando esté disponible y $\pbase$ ante una abstención prevista, siempre que la selección independiente y la referencia sean válidas. Se comparará con usar siempre $\pbase$, dando igual peso a cada escolar incluido. Cada abstención aporta diferencia cero porque ambas políticas usan la misma probabilidad. El promedio combinado puede acercarse a cero al admitir más abstenciones. Se informarán por separado los escolares y las oportunidades que sustentan cada componente. Un escolar puede contribuir a ambos. Los fallos técnicos tendrán su propio recuento.
+
+\begin{table}[htbp]
+\caption{Resultados que se comunicarán una vez cerrada la cohorte. Cada fila incluirá números de escolares y oportunidades.}\label{tab:salidas}
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.30\linewidth}LL@{}}
+\toprule
+Análisis & Oportunidades incluidas & Medida\\
+\midrule
+Pronósticos prospectivos & Selección independiente y dos pronósticos a tiempo & Brier de cada rama y diferencia por escolar\\
+Referencia retrospectiva & Los mismos pares & Brier y usos del valor de estrato vacío\\
+Respaldo, componentes & Pares y abstenciones previstas con selección y referencia válidas, por separado & Diferencia en los pares y diferencia cero en las abstenciones\\
+Política de respaldo & Unión de esos dos componentes & Diferencia combinada por escolar\\
+Factibilidad & Todas las reservas y todos los escolares que iniciaron & Cobertura por reserva y proporción de escolares con algún par\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Para la diferencia principal y la cobertura se harán 5\,000 remuestreos por escolar con semilla 451. En cada réplica se tomarán con reemplazo tantos escolares como hayan iniciado sesión y se conservarán juntas sus reservas. En la referencia retrospectiva se excluirán todas las copias del escolar evaluado. Si una réplica con reservas carece de pares, su cobertura valdrá cero y su diferencia de Brier quedará indefinida. Se publicarán la estimación, el número de escolares contribuyentes y el de réplicas válidas sobre 5\,000. Se añadirán percentiles 2,5 y 97,5, con interpolación lineal, solo con al menos diez escolares contribuyentes, 4\,750 réplicas válidas y una distribución variable del indicador. Para cobertura contribuye todo escolar con reserva y para Brier, quien tenga al menos un par. Estos mínimos de presentación se fijan por la inestabilidad de muestras pequeñas. Se informará también el rango de estimaciones obtenidas al retirar un escolar a la vez y cuántas quedaron indefinidas.
+
+La calibración se describirá en tres bandas fijadas de antemano para $\pdial$. Las bandas abarcan valores por debajo de $0{,}40$, desde $0{,}40$ hasta antes de $0{,}70$ y desde $0{,}70$ en adelante. Cada banda mostrará el número de escolares, el de respuestas, la probabilidad media y la proporción de aciertos. La distinción entre una estimación incierta y el conocimiento del estudiante es importante en el modelado del aprendizaje \citep{conati}. Con pocos escolares por banda interesan sobre todo los denominadores y la magnitud de los desacuerdos.
+
+Para proteger a las familias, las tablas públicas agruparán o suprimirán celdas con menos de cinco escolares y también las celdas complementarias que permitan deducirlas. Se aplicará esta regla a los cruces por grado, habilidad, motivo de pérdida y banda de calibración. Los recuentos completos quedarán disponibles para el análisis autorizado.
+
+\section{Qué justificaría un estudio posterior}
+Se proponen dos mínimos operativos para decidir si merece la pena repetir el procedimiento. Al menos el 70\,\% de las reservas deberá producir un par, de modo que, de cada diez oportunidades iniciadas, se pierdan como máximo tres. Además, al menos el 80\,\% de los escolares que iniciaron deberá contribuir un par. Una cobertura de 42/60 con solo 21 de 30 escolares representados incumpliría el segundo mínimo (figura~\ref{fig:cobertura}). Son tolerancias de uso propuestas para este piloto. El equipo docente y la persona responsable del análisis deberán confirmar o ajustar sus valores y fechar el criterio antes de la primera reserva.
+
+Aunque se superen ambos mínimos, se revisará el instrumento si algún grado con al menos cinco escolares carece de pares. Se examinarán las pérdidas por dificultad auditiva declarada y por falta de evidencia oral. Una concentración de pérdidas limitará el alcance de cualquier réplica. Si faltan participantes para valorar un grado o la estabilidad del error, se declarará inconclusa esa parte de la decisión. Errores similares en ambos pronósticos podrían reflejar que la ficha ya contiene información suficiente o que el piloto ofrece poca precisión.
+
+Las familias que vuelven para una tercera sesión pueden diferir de las que solo completan una. El ruido en casa y las expresiones que aluden a la pantalla dificultan la transcripción. Una ayuda familiar puede pasar inadvertida. «Independiente» se refiere a las ayudas observables en Aule. La muestra de conveniencia, las dos habilidades elegidas y la selección en pantalla limitan la generalización.
+
+\section{Ética, datos y estado del estudio}
+Se propone el siguiente circuito de datos para el estudio, sujeto a evaluación institucional en el marco de la Ley peruana n.° 29733 y su reglamento.\footnote{\href{https://www.gob.pe/institucion/anpd/normas-legales/6554453-n-016-2024-jus}{Decreto Supremo n.° 016-2024-JUS. Ministerio de Justicia y Derechos Humanos.}} Antes de invitar se identificarán responsable del tratamiento, custodio, contacto de retiro, proveedores de reconocimiento e inferencia, subencargados, países de procesamiento y conservación efectiva en copias y registros. Se verificará documentalmente la deshabilitación de la retención en proveedores y la exclusión del uso para entrenamiento. Si la ruta del servicio habitual no admite esas condiciones, se revisará la arquitectura y se someterá el cambio a la instancia ética competente. La familia podrá seguir utilizando el tutor si declina participar.
+
+En el circuito propuesto, el audio se tratará en memoria hasta obtener la transcripción o abandonar la interacción. El estudio no guardará grabaciones. Al modelo se remitirá únicamente la ficha y, en la rama correspondiente, la conversación de práctica tras retirar nombres y otros identificadores. Los extractos mínimos de texto para adjudicar las intervenciones y su orden quedarán cifrados y accesibles solo a los revisores y al custodio, hasta 30 días después de cada sesión. La doble codificación y la resolución deberán ocurrir dentro de ese plazo. Luego se borrarán los extractos. El archivo analítico contendrá seudónimo, grado, ordinal, ficha y versiones, estados y valores de pronóstico, tiempos relativos, primera selección, primera ayuda y etiquetas de revisión. El custodio conservará por separado la correspondencia entre seudónimo y participante. Se propone eliminar ambos archivos a los doce meses del cierre. Los consentimientos tendrán un plazo institucional separado que deberá especificarse en el expediente.
+
+El representante recibirá una hoja de consentimiento y el escolar una explicación de asentimiento adecuada a su edad. El contacto designado tramitará el retiro inmediato de nuevas observaciones y, mientras puedan identificarse, la eliminación de registros individuales y extractos. Se documentará la propagación del borrado y se propone un máximo adicional de 30 días para expirar las copias de respaldo, con reaplicación del borrado si se restauran. Se explicará el límite del retiro tras la agregación irreversible. Los documentos para familias distinguirán los datos del servicio habitual de los autorizados para investigación. El circuito real, las condiciones contractuales, los plazos y los formularios deberán concordar con el pronunciamiento ético antes del reclutamiento.
+
+El estudio evalúa una herramienta vinculada a su propio equipo de desarrollo, lo que crea un interés en cómo se califican exclusiones y resultados. Se propone que una persona ajena a la operación de Aule custodie las etiquetas y que otra persona independiente reproduzca el análisis a partir del plan y los datos seudonimizados. Se conservarán las decisiones iniciales y los motivos de exclusión para esa revisión. La identidad, afiliación y aceptación de quienes asuman estas funciones, la financiación y las contribuciones y vínculos individuales quedan pendientes de declaración y firma antes del reclutamiento. También están pendientes la revisión docente del banco, el ensayo técnico en el sistema de campo y la decisión ética.
+
+\section{Conclusión}
+La pregunta que el piloto podrá responder es si la conversación mejora el pronóstico de una primera elección inmediata entre quienes pueden aportar una comparación válida. Una diferencia de Brier negativa que conserve su signo al retirar cualquier escolar, junto con ambos mínimos de cobertura y representación y una distribución de pérdidas compatible con la población de interés, justificaría una réplica en otra cohorte y con nuevas formas. Si el signo depende de un solo escolar, faltan pares o las pérdidas se concentran en un grupo, corresponderá revisar la medición antes de ampliar el estudio. La eficacia de la tutoría y la permanencia del aprendizaje requieren un diseño con comparación educativa y seguimiento posterior.
+
+\appendix
+\section{Ejemplo reproducible con seis sesiones ficticias}\label{sec:ejemplo}
+La tabla~\ref{tab:ejemplo} permite verificar el análisis con lápiz y papel. Cada fila representa una sesión iniciada. Las letras identifican escolares ficticios. Para comprobar la referencia retrospectiva, las seis oportunidades corresponden al mismo estrato de habilidad, formato y dificultad. Los guiones indican que la sesión terminó antes de registrar los pronósticos en este ejemplo.
+
+\begin{table}[htbp]
+\caption{Entradas ficticias y tratamiento de la primera respuesta.}\label{tab:ejemplo}
+\begin{tabularx}{\linewidth}{@{}lccL@{}}
+\toprule
+Sesión & $\pdial$ & $\pbase$ & Primera acción y tratamiento\\
+\midrule
+A1 & 0,80 & 0,50 & Acierta antes de una pista. Entra con $y=1$.\\
+A2 & 0,70 & 0,50 & Falla y luego corrige con ayuda. Entra con $y=0$.\\
+B1 & 0,60 & 0,50 & Oye una repetición literal y acierta. Entra con $y=1$.\\
+C1 & 0,75 & 0,50 & Pide una pista antes de elegir. Queda sin $y$.\\
+D1 & Abst. & 0,50 & Acierta. La abstención permite evaluar el respaldo.\\
+E1 & --- & --- & Sale durante la práctica. Cuenta para cobertura.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La cobertura es $3/6 = 50$\,\%. Con diálogo, los dos errores de A son $0{,}04$ y $0{,}49$, con media $0{,}265$. El de B es $0{,}16$. Al dar a ambos escolares idéntico peso, el error con diálogo es $0{,}2125$ y el de referencia es $0{,}2500$. Así, $\widehat{\Delta}=-0{,}0375$. Con igual peso por oportunidad, la diferencia pasa a $-0{,}0200$. La estrategia de respaldo incorpora el acierto de D. Al usar la misma referencia para sus dos pronósticos, su diferencia es cero. La media por escolar pasa a $-0{,}0250$ sobre cuatro oportunidades de tres escolares. Los mismos datos ficticios ilustran cómo una reducción del error entre los pares observados puede coexistir con una cobertura inferior a la prevista.
+
+Los escolares A y B representan dos de los cinco que iniciaron sesión. Al restringir el análisis a la primera sesión quedan dos pares entre cinco reservas. La referencia retrospectiva asigna a las dos sesiones de A una probabilidad de $3/4$, usando los aciertos de B y D. Para B asigna $3/5$, usando las dos respuestas de A y la de D. Su Brier medio por escolar es $0{,}23625$. La comparación ilustra por qué hay que retirar todas las sesiones del escolar al construir esa referencia.
+
+Al retirar A, la diferencia pasa a $-0{,}0900$. Al retirar B, pasa a $+0{,}0150$. El signo del ejemplo depende de un solo escolar. Con dos contribuyentes, se publicaría el recuento y este rango de sensibilidad. El criterio para presentar un intervalo percentil requiere diez.
+
+El material suplementario incluye una comprobación exacta del remuestreo. Con cinco escolares se pueden formar $5^5=3\,125$ muestras ordenadas de cinco escolares con reemplazo. En $3^5=243$ de ellas solo aparecen C, D y E, quienes carecen de pares evaluables. Para esas muestras la cobertura es cero y la diferencia de errores queda indefinida. Esta distinción permite comprobar el programa independientemente del resultado de una semilla concreta.
+
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{0.16em}
+\bibliography{referencias}
+\end{document}

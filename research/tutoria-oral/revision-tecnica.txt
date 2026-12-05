@@ -1,0 +1,26 @@
+Revisión técnica del protocolo de Aule
+4 de diciembre de 2026
+
+Alcance de esta versión
+Se revisó el protocolo prospectivo de 15 páginas y se documentó la respuesta a 23 observaciones en respuesta-al-jurado.csv. El manuscrito incluye siete tablas, dos figuras y un ejemplo numérico de seis sesiones ficticias. Las simulaciones de cobertura, los ocho casos docentes y los ensayos de envío son ejercicios independientes con datos inventados.
+
+Bibliografía y búsqueda
+Se cotejaron las 19 claves citadas con las entradas leídas por Pandoc, la matriz bibliográfica y los enlaces del PDF. Hay quince DOI, tres identificadores Handle de la PUCP y un registro ERIC. La norma peruana se enlaza por separado a la página oficial del Decreto Supremo n.° 016-2024-JUS. Se protegieron los nombres de las actas en BibTeX y se cotejó el de Huang y colaboradores con ACL Anthology, https://aclanthology.org/2026.bea-1.43/. La tabla de antecedentes distingue el idioma reportado del desconocido y las pruebas posteriores de matemáticas de los criterios inmediatos.
+
+La matriz conserva las verificaciones a texto completo de la revisión bibliográfica. Para la tesis de Olguín Amado y Rodríguez Limas se empleó 2023, año de la portada. El depósito institucional es de febrero de 2024. El listado ERIC documenta 283 títulos y siete lecturas priorizadas. Los otros 276 registros carecen de decisión de elegibilidad a texto completo. Las búsquedas institucionales propuestas en Scopus y Web of Science permanecen pendientes.
+
+Se volvió a cotejar el texto del manuscrito, excluida su bibliografía, con los textos completos de las 19 obras del corpus. Tras normalizar mayúsculas, espacios y palabras partidas, se encontraron cero secuencias literales compartidas de ocho y de doce palabras. Este cotejo local tiene alcance literal y se limita al corpus consultado. La asistencia de IA y la revisión que corresponde a las personas firmantes se declaran en el método.
+
+Método y análisis
+El ejemplo reproducible da 0,2125 y 0,2500 de Brier, una diferencia por escolar de −0,0375 y cobertura de 3/6. Se comprobaron las diferencias por oportunidad y con respaldo, la referencia retrospectiva, las bandas, las 3.125 muestras ordenadas posibles y las 5.000 réplicas con semilla 451. La diferencia varía entre −0,0900 y +0,0150 al retirar un escolar. Con dos contribuyentes se omite el intervalo, según la regla del manuscrito. Se ensayaron los límites de contribuyentes, proporción de réplicas válidas y distribución constante. En los ocho casos docentes se cotejaron directamente las dos columnas del manuscrito con la clave impresa. Las proporciones de aciertos son 2/4 y 3/5 y los pares pasan de 2/8 a 3/8.
+
+Se simularon 10.000 cohortes por combinación de retorno y correlación. El programa coteja la desviación observada con la del modelo de probabilidad que la generó. Bajo retorno parcial, las 60 reservas dan un rango central del 55,0 al 83,3 % con correlación 0,40 y cobertura marginal 0,70. Se comprobó que en el plan de seis secuencias todas las formas ocupan cada ordinal una vez por bloque, que cada escolar recibe formas distintas y que alterna habilidades. El banco imprimible y su fuente contienen las seis formas y la hoja para revisión por grado. El acuerdo docente sobre dificultad y las decisiones de reclutamiento continúan pendientes.
+
+Corte temporal y etiquetas
+Un receptor HTTP en la interfaz local capturó seis peticiones de prueba. Se verificaron los cuerpos recibidos y las huellas del emisor y de la especificación. El cotejo detectó la inserción deliberada de una clave y de una intervención recibida después del corte. El comparador de campos pasó por separado el caso válido y diez controles negativos, incluidos entrada tardía, clave, orden alterado, tipo incorrecto, captura incompleta y JSON inválido. El receptor local no ejecuta inferencia. El manual de campo indica cómo repetir la prueba con el adaptador previsto y ejecutar diez casos de temporización, reconexión, duplicados y abstención con el cliente real. Ambos ensayos en el sistema de campo siguen pendientes.
+
+Presentación
+Se recompuso el proyecto Springer desde una extracción limpia, se comprobaron las referencias cruzadas, el texto extraído, las fuentes incrustadas, los enlaces y la estructura del PDF con qpdf. Se inspeccionaron las páginas y la legibilidad del diagrama temporal y del banco docente.
+
+Antes de reclutar
+La elegibilidad del banco y sus umbrales requieren decisión docente y analítica. La ruta de voz infantil, los encargados, sus condiciones contractuales, las identidades y contribuciones, el procedimiento de retiro y los plazos propuestos requieren verificación y documentación institucional. La revisión ética y los consentimientos están pendientes.

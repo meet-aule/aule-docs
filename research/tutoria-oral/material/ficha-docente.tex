@@ -1,0 +1,77 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noshorthands]{babel}
+\usepackage{lmodern,array,tabularx,booktabs}
+\usepackage[margin=22mm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\blank}{\rule{1.05cm}{0.3pt}}
+\begin{document}
+{\Large\bfseries Ficha de revisión docente}\\
+{\large Primer intento independiente en una tutoría oral de matemáticas}
+
+\textbf{Hoja 1. Codificación individual.} Entregar solo esta página a cada persona. Leer los ocho casos ficticios y completar las tres columnas. En todos los casos existe un ejercicio reservado y el pronóstico de la ficha llegó a tiempo. Salvo que se indique lo contrario, hubo una respuesta matemática interpretable durante la práctica y el pronóstico con diálogo llegó antes de mostrar el nuevo ejercicio.
+
+\textbf{D} indica el estado del pronóstico con diálogo. Usar V (válido a tiempo), A (abstención por falta de evidencia matemática) o T (tardío). \textbf{Y} indica el desenlace independiente. Usar 1 (acierto), 0 (error) o un guion (sin observar o indeterminado). \textbf{Par} indica si la oportunidad entra en la comparación principal. Anotar sí o no.
+
+Revisor/a \rule{4cm}{0.3pt}\hfill Versión y fecha \rule{4cm}{0.3pt}
+
+\renewcommand{\arraystretch}{1.45}
+\begin{tabularx}{\linewidth}{@{}lLccc@{}}
+\toprule
+Caso & Secuencia observada & D & Y & Par \\
+\midrule
+A & Ante el nuevo ejercicio dice «no se escucha la pregunta». Se reproduce la misma consigna sin destacar una opción. Elige la correcta. & \blank & \blank & \blank\\
+B & Pide «dame una pista» y enseguida elige la respuesta correcta. La pista aún no ha empezado a sonar. & \blank & \blank & \blank\\
+C & Toca la opción incorrecta. Después de escuchar una explicación cambia a la correcta. & \blank & \blank & \blank\\
+D & En toda la práctica solo se oye «no se escucha». En el nuevo ejercicio elige la opción correcta sin recibir ayuda. El evaluador aplica la regla de disponibilidad. & \blank & \blank & \blank\\
+E & Se registran una pista y la selección correcta con la misma hora. El orden de presentación al escolar quedó sin registrar. & \blank & \blank & \blank\\
+F & El tutor dice la respuesta correcta y, cuando termina, el escolar toca esa misma opción. & \blank & \blank & \blank\\
+G & El pronóstico con diálogo llega después de abrirse el ejercicio. El escolar, sin recibir pistas, elige la opción incorrecta. & \blank & \blank & \blank\\
+H & Durante la práctica afirma que 13 es mayor que 15. Ante el ejercicio nuevo dice «no sé» y pulsa «pasar» sin elegir. & \blank & \blank & \blank\\
+\bottomrule
+\end{tabularx}
+
+\textbf{Para la reunión.} Marcar el caso más dudoso y anotar qué palabra, acción o marca temporal hizo falta para decidir.
+
+\vspace{4pt}\rule{\linewidth}{0.3pt}
+
+\vspace{9pt}\rule{\linewidth}{0.3pt}
+
+\newpage
+{\Large\bfseries Clave de cotejo y acta breve}
+
+\textbf{Hoja 2. Abrir tras la codificación individual.} La clave expresa las reglas que se proponen para el piloto. Anotar los desacuerdos antes de discutirlos. Una objeción docente puede justificar cambiar la regla.
+
+\renewcommand{\arraystretch}{1.32}
+\begin{tabularx}{\linewidth}{@{}lcccL@{}}
+\toprule
+Caso & D & Y & Par & Criterio propuesto\\
+\midrule
+A & V & 1 & Sí & Comunica una dificultad para oír. La repetición literal conserva abierta la oportunidad. El acierto consta en la primera selección.\\
+B & V & --- & No & La solicitud explícita de una pista cierra el intento independiente en el momento de pedirla.\\
+C & V & 0 & Sí & La primera selección fue incorrecta. La ayuda y la corrección ocurrieron después.\\
+D & A & 1 & No & En la práctica faltó una respuesta matemática interpretable. La selección independiente posterior sí permite evaluar la estrategia de respaldo.\\
+E & V & --- & No & La igualdad de horas deja abierta la posibilidad de que la pista llegara primero. Falta información para ordenar los eventos.\\
+F & V & --- & No & La solución se reveló antes de elegir. Se conserva el motivo de invalidación.\\
+G & T & 0 & No & El error independiente sí se observa. La predicción tardía cuenta como fallo técnico y queda fuera también del respaldo.\\
+H & V & --- & No & La comparación equivocada de la práctica es evidencia matemática interpretable. En el ejercicio reservado se observó que el escolar prefirió pasar.\\
+\bottomrule
+\end{tabularx}
+
+\textbf{Recuento de control.} Las ocho reservas permanecen en el denominador. En cuatro se observa una primera selección independiente (A, C, D y G). Dos producen un par completo (A y C). Son proporciones construidas para este ejercicio de codificación.
+
+\textbf{Registro de la conversación docente.} Antes de consultar la clave, dos revisores comparan sus primeras respuestas. Para cada columna, anotar coincidencias entre revisores sobre ocho casos y conservar el identificador de cada discrepancia.
+
+D \rule{1.25cm}{0.3pt} / 8 \hfill Y \rule{1.25cm}{0.3pt} / 8 \hfill Par \rule{1.25cm}{0.3pt} / 8
+
+\vspace{4pt}Caso y regla que se propone precisar \rule{7cm}{0.3pt}
+
+Evento observable que permitiría resolver la duda \rule{5.5cm}{0.3pt}
+
+Versión acordada para una segunda lectura \rule{6.25cm}{0.3pt}
+
+Este ejercicio sirve para localizar ambigüedades antes del reclutamiento. Ocho casos deliberadamente difíciles y ficticios permiten examinar la definición y dejan pendiente medir su fiabilidad en sesiones reales.
+\end{document}

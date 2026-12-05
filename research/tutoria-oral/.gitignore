@@ -1,0 +1,13 @@
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+*.synctex.gz
+__pycache__/
+capturas-sinteticas.json
+sn-apacite.bst
+sn-jnl.cls

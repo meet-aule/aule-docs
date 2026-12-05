@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230">
+<title>Momento del pronóstico y de la primera selección</title>
+<rect width="760" height="230" fill="white"/>
+<defs><marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10Z" fill="#364751"/></marker></defs>
+<g font-family="Arial, sans-serif" fill="#172d36">
+<g font-size="17" font-weight="bold">
+<text x="10" y="28">Reserva</text><text x="153" y="28">Cierre del diálogo</text>
+<text x="510" y="28">Apertura</text><text x="676" y="28" text-anchor="middle">Primera selección</text>
+</g>
+<path d="M42 57 H722" fill="none" stroke="#364751" stroke-width="2" marker-end="url(#flecha)"/>
+<g fill="#364751"><circle cx="44" cy="57" r="5"/><circle cx="218" cy="57" r="5"/><circle cx="550" cy="57" r="5"/><circle cx="690" cy="57" r="5"/></g>
+<path d="M218 65 V172 M550 65 V180" fill="none" stroke="#636e74" stroke-width="2" stroke-dasharray="5 4"/>
+<g font-size="17">
+<text x="13" y="110">Solo ficha</text><text x="13" y="161">Ficha y diálogo</text>
+<text x="302" y="97">Recepción</text><text x="393" y="148">Recepción</text>
+</g>
+<g stroke="#205567" stroke-width="3" fill="none"><path d="M226 108 H339"/><path d="M226 159 H430"/></g>
+<g fill="white" stroke="#205567" stroke-width="2"><circle cx="226" cy="108" r="5"/><circle cx="226" cy="159" r="5"/></g>
+<g fill="#205567"><circle cx="339" cy="108" r="5"/><circle cx="430" cy="159" r="5"/></g>
+<text x="218" y="202" font-size="16" text-anchor="middle">Envío de ambas llamadas</text>
+<text x="550" y="202" font-size="16" text-anchor="middle">Límite de validez si el ítem se abre antes de 5 s</text>
+</g></svg>
