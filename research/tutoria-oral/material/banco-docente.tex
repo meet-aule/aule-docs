@@ -1,0 +1,57 @@
+% !TeX program = pdflatex
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern,booktabs,tabularx,array}
+\usepackage[margin=20mm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\newcommand{\punto}{\raisebox{.08ex}{\Large\textbullet}\hspace{.6em}}
+\newcommand{\respuesta}[1]{\fbox{\rule[-.4em]{0pt}{1.7em}\makebox[2.4em]{\Large #1}}}
+\newcommand{\tarjeta}[4]{\begin{minipage}[t][48mm][t]{.47\linewidth}\textbf{#1}\par #2\par\medskip\centering #3\par\medskip #4\end{minipage}}
+\begin{document}
+{\Large\bfseries Banco inicial de conteo y comparación}\\
+Propuesta 0.1 para revisión docente. Primero y segundo de primaria.
+
+Cada recuadro muestra una forma reservada. Leer la consigna una vez con entonación neutra. En la sesión se presentará solo la tarea asignada. Las tarjetas siguientes corresponden a la disposición del primer bloque.
+
+\tarjeta{C1}{Elige el número mayor.}{}{\respuesta{14}\quad\respuesta{17}}\hfill
+\tarjeta{N1}{¿Cuántos puntos hay?}{\punto\punto\punto\punto\\\punto\punto\punto}{\respuesta{6}\;\respuesta{7}\;\respuesta{8}}
+
+\hrule\vspace{7pt}
+\tarjeta{C2}{Elige el número mayor.}{}{\respuesta{16}\quad\respuesta{15}}\hfill
+\tarjeta{N2}{¿Cuántos puntos hay?}{\punto\punto\punto\\\punto\punto\punto\\\punto\punto\punto}{\respuesta{8}\;\respuesta{7}\;\respuesta{9}}
+
+\hrule\vspace{7pt}
+\tarjeta{C3}{Elige el número mayor.}{}{\respuesta{12}\quad\respuesta{19}}\hfill
+\tarjeta{N3}{¿Cuántos puntos hay?}{\punto\punto\punto\punto\\\punto\punto\\\punto\punto\punto\punto\punto}{\respuesta{11}\;\respuesta{13}\;\respuesta{12}}
+
+\newpage
+{\Large\bfseries Clave, dificultad y dictamen docente}
+
+La dificultad propuesta es baja en comparación si ambos números están en la misma decena y difieren en al menos tres unidades. En conteo es baja con hasta ocho puntos distribuidos en una o dos filas regulares. Las demás formas se clasifican como altas dentro de este banco. Se trata de una previsión que debe revisarse para cada grado.
+
+\begin{tabularx}{\linewidth}{@{}llXll@{}}\toprule
+Forma & Práctica previa & Demanda y distractores de la reserva & Clave & Prevista\\\midrule
+C1 & 12 y 15 & Comparar unidades, distancia 3. & 17 & Baja\\
+C2 & 11 y 14 & Comparar dos números consecutivos. & 16 & Alta\\
+C3 & 13 y 18 & Comparar unidades, distancia 7. & 19 & Baja\\
+N1 & 5 fichas & Contar dos filas (4 y 3). Distractores 6 y 8. & 7 & Baja\\
+N2 & 6 fichas & Contar tres filas de 3. Distractores 8 y 7. & 9 & Alta\\
+N3 & 8 fichas & Contar tres filas (4, 2 y 5). Distractores 13 y 12. & 11 & Alta\\
+\bottomrule\end{tabularx}
+
+El escolar elige entre dos números o tres cantidades. En conteo, la clave aparece una vez como menor, una como mediana y una como mayor de las tres opciones. La inversión o rotación descrita en el manuscrito cambia la posición de las opciones y conserva el estímulo y la clave.
+
+Antes de ver respuestas, cada revisor verifica la clave y anota baja o alta para cada grado. Si se discrepa de la regla, anotar el rasgo observable, acordar el texto y fechar la versión previa a la primera reserva. Una forma con clave o dificultad sin resolver se reemplaza antes de fijar la lista.
+
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\linewidth}{@{}lccX@{}}\toprule
+Forma & Primero & Segundo & Objeción, cambio o decisión acordada\\\midrule
+C1 &&&\\\midrule C2 &&&\\\midrule C3 &&&\\\midrule N1 &&&\\\midrule N2 &&&\\\midrule N3 &&&\\\bottomrule
+\end{tabularx}
+
+Revisor/a y fecha \hrulefill\\[6pt]
+Versión acordada por el equipo \hrulefill
+\end{document}

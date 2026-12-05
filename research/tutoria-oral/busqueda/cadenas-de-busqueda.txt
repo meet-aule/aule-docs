@@ -1,0 +1,107 @@
+AULE · ESTRATEGIA BIBLIOGRÁFICA
+Versión de trabajo del 4 de diciembre de 2026 · idioma del manuscrito: español
+
+Pregunta del estudio
+¿Con qué precisión predice la evidencia de una tutoría oral de matemáticas en español que un estudiante de primaria resolverá un ejercicio nuevo de la misma habilidad al primer intento sin ayuda?
+
+1. Scopus · búsqueda avanzada de documentos
+Acceso institucional: https://pucp.elogim.com/auth-meta/login.php?url=https://www.scopus.com/home.url
+Estado: cadena preparada. La ruta verificada llegó a la pantalla de identificación PUCP. Recuento pendiente.
+Copiar el bloque completo. Título, resumen y palabras clave. Sin límite de año, idioma, edad o tipo documental en la búsqueda inicial.
+
+TITLE-ABS-KEY(
+  ("intelligent tutor*" OR "conversational tutor*" OR "dialogue-based tutor*"
+   OR "dialog-based tutor*" OR "tutoring dialog*" OR "tutor-student dialog*"
+   OR "AI tutor*" OR AutoTutor
+   OR (("generative AI" OR "large language model*") AND (tutor* OR dialog*)))
+  AND (math* OR arithmetic* OR numeracy OR algebra* OR fraction*)
+  AND (predict* OR assess* OR calibrat* OR "knowledge tracing" OR mastery
+       OR unassisted OR "without assistance" OR "independent performance"
+       OR transfer OR posttest* OR "post-test*")
+)
+
+2. Web of Science Core Collection · búsqueda avanzada
+Acceso institucional: https://pucp.elogim.com/auth-meta/login.php?url=https://www.webofscience.com
+Estado: cadena preparada. La ruta verificada llegó a la pantalla de identificación PUCP. Recuento e índices habilitados pendientes.
+En la colección principal, Topic incluye título, resumen, palabras clave de autor y Keywords Plus. Registrar los índices efectivamente disponibles y el intervalo seleccionado.
+
+TS=(
+  ("intelligent tutor*" OR "conversational tutor*" OR "dialogue-based tutor*"
+   OR "dialog-based tutor*" OR "tutoring dialog*" OR "tutor-student dialog*"
+   OR "AI tutor*" OR AutoTutor
+   OR (("generative AI" OR "large language model*") AND (tutor* OR dialog*)))
+  AND (math* OR arithmetic* OR numeracy OR algebra* OR fraction*)
+  AND (predict* OR assess* OR calibrat* OR "knowledge tracing" OR mastery
+       OR unassisted OR "without assistance" OR "independent performance"
+       OR transfer OR posttest* OR "post-test*")
+)
+
+3. ERIC · búsqueda ejecutada
+Servicio: https://api.ies.ed.gov/eric/
+Fecha: 4 de diciembre de 2026. Búsqueda general del índice. Sin filtros de fecha, idioma o revisión por pares.
+Expresión literal enviada en el parámetro search:
+
+("intelligent tutoring" OR "conversational tutor" OR "conversational tutoring" OR "tutoring dialogues" OR "tutoring dialogue" OR "tutor-student dialogues" OR "dialogue-based tutoring" OR "AI tutor" OR "AI tutors" OR AutoTutor) AND (mathematics OR math OR arithmetic OR numeracy OR algebra OR fractions) AND (predict* OR assess* OR "knowledge tracing" OR mastery OR unassisted OR "without assistance" OR transfer OR posttest OR "post-test")
+
+Consulta reproducible de la primera página:
+https://api.ies.ed.gov/eric/?search=(%22intelligent%20tutoring%22%20OR%20%22conversational%20tutor%22%20OR%20%22conversational%20tutoring%22%20OR%20%22tutoring%20dialogues%22%20OR%20%22tutoring%20dialogue%22%20OR%20%22tutor-student%20dialogues%22%20OR%20%22dialogue-based%20tutoring%22%20OR%20%22AI%20tutor%22%20OR%20%22AI%20tutors%22%20OR%20AutoTutor)%20AND%20(mathematics%20OR%20math%20OR%20arithmetic%20OR%20numeracy%20OR%20algebra%20OR%20fractions)%20AND%20(predict*%20OR%20assess*%20OR%20%22knowledge%20tracing%22%20OR%20mastery%20OR%20unassisted%20OR%20%22without%20assistance%22%20OR%20transfer%20OR%20posttest%20OR%20%22post-test%22)&format=json&start=0&rows=100
+
+Se descargaron las páginas que comienzan en 0, 100 y 200. El índice devolvió 283 registros y se verificaron 283 identificadores ERIC distintos. El archivo resultados-eric.csv conserva título, autores, año, tipo e identificador con enlace. Las dos columnas finales están disponibles para el cribado.
+Comprobaciones puntuales: EJ1181934 recuperó SKOPE-IT, antecedente de tutoría dialogada y matemáticas. ED675668 trata de interpretación musical y muestra por qué hace falta revisar la pertinencia. Los 283 son resultados brutos. ERIC y los índices comerciales tienen coberturas y campos distintos.
+
+4. Consulta complementaria en español · preparada para Scopus
+Busca publicaciones cuyos metadatos en español usan términos distintos de los anglófonos. Combinar y deduplicar con la búsqueda principal. En el Catálogo PUCP (https://pucp.ent.sirsi.net/client/es_ES/campus/?) usar los títulos o DOI concretos para localizar ejemplares y acceso al texto.
+
+TITLE-ABS-KEY(
+  ("tutor inteligente" OR "tutores inteligentes" OR "tutor conversacional"
+   OR "tutoría conversacional" OR "agente conversacional" OR "tutor de IA")
+  AND (matemática* OR aritmética OR numeración OR álgebra OR fracciones)
+  AND (predic* OR evaluac* OR dominio OR transferencia OR "sin ayuda" OR "primer intento")
+)
+
+5. Criterios de selección
+Revisión principal: estudios empíricos con estudiantes reales que vinculen la interacción tutorial con un resultado posterior de corrección, desempeño independiente o transferencia en matemáticas. Identificar explícitamente ayuda permitida, momento y unidad de la evaluación. Conservar educación superior, otros idiomas y tutoría escrita como evidencia indirecta etiquetada; describir por separado los trabajos que sean directamente aplicables a primaria oral en español. Registrar experimentos de eficacia y estudios predictivos por separado.
+Antecedentes de método: incluir en una lista separada las predicciones sobre el siguiente turno, pruebas con estudiantes simulados y evaluaciones de conocimiento previo cuando informen el diseño. Excluir de la síntesis principal los trabajos que solo miden satisfacción o exactitud del modelo al resolver matemáticas. Conservar un motivo principal por exclusión a texto completo.
+Recuperación adicional: rastrear referencias y citas posteriores de Scarlatos et al. (2025), Huang et al. (2026) y Nye et al. (2018). Si un artículo conocido no aparece, probar su título exacto, revisar qué bloque lo excluyó y documentar cualquier modificación y nueva ejecución. No exigir «voz» o «primaria» en la cadena principal evita perder trabajos metodológicos anteriores.
+Registro final por ejecución: fecha, plataforma, colección, índices, campos, cadena exacta, filtros, recuento y archivo exportado. Al combinar bases, deduplicar por DOI normalizado y luego por título normalizado, año y primer autor, con revisión manual de los pares dudosos y de preprint/publicación. Mantener identificadores y procedencias de los duplicados. Comparar estudios accesibles a texto completo antes de declarar una brecha de investigación.
+
+Documentación de sintaxis y acceso
+Biblioteca PUCP: https://biblioteca.pucp.edu.pe/
+Scopus: https://elsevier.libguides.com/Scopus/topical-search
+Web of Science: https://webofscience.zendesk.com/hc/en-us/articles/26916347018257-Web-of-Science-Core-Collection-Advanced-Search-Field-Tags
+
+6. Catálogo y Repositorio Institucional PUCP · comprobación del 4 de diciembre de 2026
+En el catálogo Sirsi, la frase "intelligent tutoring systems" devolvió 22 resultados en la lista principal. Las pestañas federadas de bases de datos tienen resultados propios. La búsqueda por título "Advances in intelligent tutoring systems" recuperó el registro SD_ILS:522082, cuyo enlace institucional al libro pide autenticación PUCP.
+Ficha: https://pucp.ent.sirsi.net/client/es_ES/campus/search/detailnonmodal/ent:$002f$002fSD_ILS$002f0$002fSD_ILS:522082/one
+Capítulo seleccionado: Conati, C. (2010). Bayesian Student Modeling, pp. 281–299. Fundamento para representar la incertidumbre de una estimación del conocimiento. Copia pública del capítulo: https://www.cse.unr.edu/~sjose/Papers%20Referenced/Bayesian%20Student%20Modeling.pdf
+
+En el Repositorio Institucional se consultaron los metadatos y resúmenes públicos. Los tres registros siguientes declaran acceso abierto. Son fuentes de contexto pedagógico y evaluación. Registrarlas por separado del conjunto de estudios predictivos elegibles.
+• "pensamiento numérico" (3 resultados). Cotrina Castro, M. D. (2025). Estrategias docentes que promueve el desarrollo del pensamiento numérico en estudiantes de primer grado de primaria, en una institución educativa en Lima Metropolitana. Observación y entrevistas para contextualizar las tareas con números. https://hdl.handle.net/20.500.12404/30601
+• "retroalimentación" AND "matemática" (58 resultados). Boyco Orams, A. (2019). La retroalimentación en el proceso de aprendizaje de las matemáticas de alumnas de 5to grado de primaria de un colegio privado de Lima. Estudio de caso útil para definir cuándo el tutor ha empezado a ayudar. https://hdl.handle.net/20.500.12404/14051
+• "sentido numérico" (2 resultados). Olguín Amado, O. A. y Rodríguez Limas, N. V. (2023, año de la portada; depósito en el repositorio institucional en 2024). Predictores cognitivos del rendimiento matemático bajo la perspectiva de las habilidades de dominio general y específico. Revisión documental para distinguir el constructo de sentido numérico de la corrección de un único ítem. https://hdl.handle.net/20.500.12404/27013
+
+Estos recuentos pertenecen a búsquedas diferentes. No se suman a los 283 identificadores ERIC de la exportación.
+
+7. Lectura dirigida para la versión ampliada del protocolo
+Se documentó lectura dirigida de tres textos recuperados en ERIC. En resultados-eric.csv se anotó la razón de uso en sus filas. Al cerrar esa ronda, quedaban 280 registros pendientes de cribado. Esta selección narrativa no aporta un recuento de exclusiones ni de estudios elegibles.
+ED585774 — Crossley, Liu y McNamara (2017). Texto completo en https://files.eric.ed.gov/fulltext/ED585774.pdf y DOI https://doi.org/10.1145/3027385.3027399
+EJ1181934 — Nye et al. (2018). Texto completo en https://link.springer.com/article/10.1186/s40594-018-0109-4
+EJ1224157 — Zheng et al. (2019). Texto completo en https://doi.org/10.18608/jla.2019.62.11
+También se contrastaron las decisiones del protocolo con los textos de Feng et al. (2009), Scarlatos et al. (2025), Huang et al. (2026) y Conati (2010). En esa primera revisión se caracterizaron las tres investigaciones PUCP por sus resúmenes institucionales. Los artículos y sus enlaces figuran en la bibliografía del manuscrito.
+
+
+8. Ampliación y revisión a texto completo, 4 de diciembre de 2026
+Consulta dirigida al trabajo sobre reconocimiento de habla infantil en español. Términos usados: Spanish children's speech recognition, Spanish children, reading assessment, disfluency. Se seleccionó Vidal, Ferrer, Kamienkowski y Riera (2025), doi:10.21437/Interspeech.2025-936. Se comprobó el trabajo de Interspeech en el archivo de ISCA, páginas impresas 2855–2859.
+
+Se consultaron las tres tesis a texto completo mediante el Repositorio de Tesis PUCP. Los números de página siguientes corresponden al PDF, contando la portada. Cotrina Castro, p. 90, desarrolla la clasificación y el ordenamiento. Boyco Orams, pp. 52–53, caracteriza la retroalimentación en aula. Olguín Amado y Rodríguez Limas, p. 96, discuten el sentido numérico simbólico. Su portada acredita el año 2023. Al cerrar esta etapa se habían cotejado versiones completas de 15 referencias y quedaban por revisar 280 registros ERIC. La búsqueda conserva su carácter narrativo.
+
+9. Revisión de títulos orientada a las reglas de ayuda y al corte temporal
+Se leyeron los 283 títulos de la exportación previa. Se priorizaron cuatro textos completos adicionales sobre solicitudes de pistas, actos de diálogo o el momento de la predicción. Los tres textos de lectura dirigida anterior se conservaron. Los 276 restantes quedan sin decisión de elegibilidad. Escoger un trabajo para esta lectura narrativa no equivale al cribado sistemático de la consulta.
+ED593119 — Incluido como antecedente de la distinción entre uso de pistas y desempeño. https://files.eric.ed.gov/fulltext/ED593119.pdf
+ED682914 — Incluido como antecedente de la alineación temporal de los datos de diálogo. https://files.eric.ed.gov/fulltext/ED682914.pdf
+ED675550 — Incluido para distinguir tipos de intervenciones durante la tutoría entre pares. https://files.eric.ed.gov/fulltext/ED675550.pdf
+ED539076 — Leído. Se utilizaron trazas de interacción del problema, un punto de predicción distinto del corte previo del piloto. Queda como lectura contextual. https://files.eric.ed.gov/fulltext/ED539076.pdf
+
+10. Búsqueda dirigida sobre la petición y la presentación de ayuda
+Se emplearon los términos “help seeking”, “intelligent tutoring system”, “requested hints” y “first attempt”, y se contrastó Roll et al. (2011) con su entrada en Crossref y la tabla 1 del texto completo. DOI 10.1016/j.learninstruc.2010.07.004. Esta búsqueda complementaria se registró aparte de la exportación ERIC de 283 títulos.
+https://www.cs.cmu.edu/afs/cs/Web/People/bmclaren/pubs/RollEtAl-ImprovingHelpSeekingWithITS-LandI2011.pdf

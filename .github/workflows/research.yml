@@ -41,3 +41,19 @@ jobs:
       - run: .venv/bin/python experiment.py
       - run: .venv/bin/python build_report.py
       - run: node verify.mjs
+
+  oral-tutoring:
+    name: Oral tutoring protocol (synthetic checks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/tutoria-oral
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 comprobar-ejemplo.py
+      - run: python3 material/comprobar-corte.py
+      - run: python3 material/ensayar-envio.py
+      - run: python3 material/simular-cobertura.py

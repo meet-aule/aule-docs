@@ -20,6 +20,7 @@ there. Links into the code point at aule-sw's `main` branch.
 | [curriculum/README.md](curriculum/README.md) | How the catalogs were checked against MINEDU's programs, the changes and the doubts that remain |
 | [engine/docs/spec-demo-web.md](engine/docs/spec-demo-web.md) | The session engine's rules, with the ids the code cites (in Spanish) |
 | [research/student-performance](research/student-performance/README.md) | A reproducible grade-prediction benchmark on public data, with its own workflow |
+| [Oral mathematics tutoring protocol](research/tutoria-oral/README.md) | Pilot in preparation. Study protocol in Spanish, teacher materials and reproducible synthetic checks |
 
 ## License
 

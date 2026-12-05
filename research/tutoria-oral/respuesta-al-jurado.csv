@@ -1,0 +1,24 @@
+﻿Observación,Severidad,Ubicación en el manuscrito corregido,Tema,Respuesta,Estado
+AULE 01,MAYOR,Resumen,Significado de los dos evaluadores,Dos llamadas independientes al mismo modelo y una selección común.,Incorporado
+AULE 02,MENOR / FORMA,Resumen y §1,Voz del resumen,Se empleó redacción impersonal y se distinguieron los procedimientos futuros de los ensayos ejecutados.,Incorporado
+AULE 03,MAYOR,§3.2,Expresiones que aluden a la pantalla,"Se incorporaron dos ejemplos de «el de la derecha», con regla de abstención si falta el referente y otra evidencia.",Incorporado
+AULE 04,MAYOR,Resumen y §1,Atribución de la señal,El objetivo define el aporte conjunto de los turnos del tutor y del escolar.,Incorporado
+AULE 05,MAYOR,"§2, tabla 1",Precedente más cercano,"Se compararon población, idioma documentado, interacción, momento y criterio en tres estudios y Aule.",Incorporado
+AULE 06,MAYOR,"§3.1, tabla 2",Tamaño y retornos,Se simularon seis escenarios con 30 escolares y se distinguió su dispersión de un intervalo inferencial del piloto.,Simulación ejecutada
+AULE 07,MAYOR,§3.1 y banco docente,Dificultad por grado,"Se prepararon seis formas, claves, rúbrica, campo por grado y procedimiento de desacuerdo.",Pendiente de evaluación y firma docente
+AULE 08,MAYOR,"§3.1, tabla 3",Asignación y ausencias,"Se fijaron seis secuencias por grado, rotación de posiciones y tratamiento de ausencias y abandono.",Incorporado. Balance realizado pendiente de campo
+AULE 09,MAYOR,§3.2,Ventana de los pronósticos,"Se propusieron envío paralelo, plazo común, evidencia de apertura y registro de longitud y latencia por rama.",Especificado. Medición en campo pendiente
+AULE 10,CRÍTICO,§3.2 y ensayo de campo,Información futura en la petición,Se capturaron seis cuerpos HTTP sintéticos mediante un receptor local y se detectaron dos alteraciones. Se especificó la repetición en el adaptador del piloto.,Ensayo local ejecutado. Verificación en la ruta de campo pendiente
+AULE 11,MAYOR,"§3.2, figura 2","Cierre, envío y apertura","Se dibujaron por separado la reserva, cierre de práctica, envíos, recepciones, apertura y primera selección.",Incorporado
+AULE 12,MAYOR,§3.3 y ensayo de campo,Orden de la ayuda y el toque,"Se precisaron ordinal de cliente, inicio de audio, presentación visual, intervalos de voz y tratamiento de reconexión.",Guion preparado. Prueba en el cliente de campo pendiente
+AULE 13,MAYOR,§3.4,Reproducibilidad de etiquetas,"Doble codificación independiente de todas las reservas y tercera revisión de discrepancias, conservando etiquetas iniciales.",Plan incorporado. Designación y ejecución pendientes
+AULE 14,MAYOR,"§3.3, tabla 4",Reenvío contradictorio,"Se definieron la clave de idempotencia, la evidencia de adjudicación y la conservación de la reserva indeterminada en cobertura.",Incorporado
+AULE 15,MAYOR,§4,Población del estimando,Se explicitó quién contribuye y cómo mostrar cero a tres pares y pérdidas sin divulgar celdas pequeñas.,Incorporado
+AULE 16,MAYOR,"§4.1, tabla 6",Referencia retrospectiva,"Se identifica el uso de respuestas de otros escolares, incluso posteriores, y la población en la que se informa.",Incorporado
+AULE 17,MAYOR,"§4.1, tabla 6 y apéndice",Efecto de la abstención,Se separan los recuentos y la diferencia de pares y abstenciones. El promedio combinado evalúa una política de respaldo.,Incorporado y comprobado con datos ficticios
+AULE 18,MAYOR,§4.1 y apéndice,Incertidumbre con pocos escolares,Se fijaron mínimos de contribuyentes y de réplicas útiles y se comprobó el cambio de signo al retirar un escolar.,Incorporado y comprobado con datos ficticios
+AULE 19,MAYOR,§5 y figura 1,Criterios para una réplica,Se propusieron mínimos por reserva y por escolar y se describen los patrones que obligan a revisar la medición.,Pendiente de acuerdo docente y analítico fechado antes de campo
+AULE 20,CRÍTICO,§6,Tratamiento de voz infantil y retiro,"Se definieron categorías, acceso, borrado, plazos propuestos, retiro y verificación de proveedores. Se enlazó la norma oficial.","Responsables, contratos, formularios y pronunciamiento ético pendientes"
+AULE 21,MAYOR,§6,Intereses y revisión independiente,"Se explicita el vínculo con Aule y se separan operación, custodia, adjudicación y reproducción del análisis.","Financiación, nombres, afiliaciones y aceptación de funciones pendientes"
+AULE 22,MAYOR,§7,Inferencia y decisión posterior,Se acotó el resultado a una selección inmediata y se fijaron condiciones para replicar o revisar el procedimiento.,Incorporado
+AULE 23,MENOR / FORMA,Referencias,Mayúsculas de las actas,"Se protegieron los títulos de actas en BibTeX, incluidas las siglas NLP y BEA, y se recompuso la bibliografía.",Incorporado
